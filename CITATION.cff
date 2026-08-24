@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this skill, please cite it using the metadata below."
+title: "Paper Notebook Notes"
+type: software
+authors:
+  - family-names: "Huang"
+    given-names: "Junxi"
+version: 1.0.0
+date-released: 2026-08-24
+license: MIT
+abstract: "A modular skill for converting research papers into evidence grounded handwritten notebook notes with adaptive routing and strict length control."
